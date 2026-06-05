@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text formatting</title>
+</head>
+<body>
+
+    <header>
+
+    <h1>Welcome to my portfolio</h1>
+    <a href=" ">
+        <button>About</button>
+    </a>
+    <a href=" ">
+        <button>skills</button>
+    </a>
+    <a href=" ">
+        <button>education</button>
+    </a>
+    <a href=" ">
+        <button>contact</button>
+    </a>
+
+    </header>
+
+    <main>
+
+    <h3>vishnuvardhan pokuri</h3>
+    <img src="my pic.jpg" alt="A photo of me">
+    <p>I am a fresher and i am lokking for job oppurtunities.</p>
+    <p>recently i completed my graduation in jntua in the stream of ece.</p>
+    <p>during my acadamics i have developed a real time project that is names as rfid based vehicle starter using face detection.</p>
+    <p>the main moto of this project is to secure the vehicle from threfts.</p>
+    <h4>My Skills</h4>
+    <ol>
+        <li>python</li>   
+       <li>sql</li> 
+        <li>database</li>
+        <li>powerbi</li> 
+    </ol>
+    <h3>Education</h3>
+    <h5>Btech</h5>
+    <text>aecn clg
+         2022 - 2026  </text>
+    <h5>intermediate</h5>
+    <text>netaji vikas jr clg
+        2019 - 2021</text>
+
+        <h3>My Project</h3>
+        <table border="1">
+            <tr>
+                <th>project</th>
+                <th>description</th>
+            </tr>
+            <tr>
+                <td>portofilo</td>
+                <td>i have built a portofilo website by using html</td>
+                </tr>
+
+                <tr>
+
+                <td>major project</td>
+                <td>i have developed a real time project that is named as rfid based vehicle starter using face detection</td>
+            </tr>
+        </table>
+
+
+        </main>
+
+
+        <footer>
+
+        <h1>contact me</h1>
+        <form action="">
+            <label for="name">name:</label>
+            <input type="text">
+            <label for="email">email:</label>
+            <input type="email">
+            <br>   
+           <b>choose your gender:</b>
+           <input type="radio" id="male" value="male">
+           <label for="male">male</label>
+           <input type="radio" id="female" value="female">
+           <label for="female">female</label>
+           <br>
+           <b>choose ur intrest:</b>
+           <input type="checkbox" id="coding" value="coding">
+           <label for="coding">coding</label>
+           <input type="checkbox" id="reading" value="reading">
+           <label for="reading">reading</label>
+
+
+           <a href="">
+            <button>submit</button>
+           </a>
+
+           </footer>
+
+           </form>
+
+
+
+
+
+
+        </forms>
+
+        
+
+</body>
+</html>
